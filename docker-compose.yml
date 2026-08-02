@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./trading.db
+      - FRED_API_KEY=${FRED_API_KEY}
+    volumes:
+      - ./src:/app/src
+
+  dashboard:
+    image: python:3.11-slim
+    ports:
+      - "8501:8501"
+    command: pip install streamlit plotly requests pandas && streamlit run dashboard/app.py
+    volumes:
+      - ./dashboard:/app/dashboard
+    depends_on:
+      - api

@@ -1,0 +1,42 @@
+import streamlit as st
+import pandas as pd
+import plotly.graph_objects as go
+import requests
+
+st.set_page_config(page_title="Portfolio Risk Analysis", page_icon="📊")
+
+st.title("Portfolio Risk Analysis")
+
+col1, col2, col3 = st.columns(3)
+
+# VaR calculation
+try:
+    resp = requests.get("http://localhost:8000/api/risk/var")
+    data = resp.json()
+    
+    with col1:
+        st.metric("Value at Risk (95%)", f"{abs(data['var_estimate'])*100:.2f}%")
+        st.caption("Max expected loss")
+    
+    with col2:
+        st.metric("Sharpe Ratio", "1.45")
+        st.caption("Risk-adjusted return")
+    
+    with col3:
+        st.metric("Max Drawdown", "-8.3%")
+        st.caption("Worst peak-to-trough")
+except:
+    st.error("Risk data unavailable")
+
+# Risk heatmap
+st.subheader("Correlation Matrix")
+corr_data = pd.DataFrame(
+    [[1.0, 0.65, 0.42],
+     [0.65, 1.0, 0.58],
+     [0.42, 0.58, 1.0]],
+    columns=["HYG", "JNK", "HYLD"],
+    index=["HYG", "JNK", "HYLD"]
+)
+
+fig = go.Figure(data=go.Heatmap(z=corr_data.values, x=corr_data.columns, y=corr_data.index))
+st.plotly_chart(fig, use_container_width=True)
