@@ -603,43 +603,6 @@ pip install --upgrade numpy pandas scikit-learn scipy
 python -c "from src.ml.models import MLModels; print('OK')"
 ```
 
----
-
-## 📚 Learning Resources
-
-### Finance Concepts
-- [Bond Duration Explained](https://en.wikipedia.org/wiki/Bond_duration)
-- [Value at Risk (VaR)](https://en.wikipedia.org/wiki/Value_at_risk)
-- [Modern Portfolio Theory](https://en.wikipedia.org/wiki/Modern_portfolio_theory)
-- [Credit Spreads](https://www.investopedia.com/terms/c/creditspread.asp)
-
-### APIs & Data
-- [FRED API Documentation](https://fred.stlouisfed.org/docs/api/)
-- [yfinance Documentation](https://github.com/ranaroussi/yfinance)
-- [FRED Account Setup](https://fredaccount.stlouisfed.org/login)
-
-### Technology
-- [FastAPI Docs](https://fastapi.tiangolo.com/)
-- [Streamlit Docs](https://docs.streamlit.io/)
-- [SQLAlchemy Guide](https://docs.sqlalchemy.org/)
-- [Docker Guide](https://docs.docker.com/)
-
-### ML & Quantitative Methods
-- [LSTM Networks](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
-- [Time Series Forecasting](https://www.tensorflow.org/tutorials/structured_data/time_series)
-- [Monte Carlo Methods](https://en.wikipedia.org/wiki/Monte_Carlo_method)
-
----
-
-## 📝 License
-
-MIT License - See LICENSE file for details
-
-Copyright (c) 2026 Mehak Arora
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software.
-
----
 
 ## 🤝 Contributing
 
