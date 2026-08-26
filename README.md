@@ -11,7 +11,7 @@ A production-grade bond trading analytics platform with machine learning predict
 
 ## 🎯 Overview
 
-This platform combines quantitative finance, machine learning, and real-time monitoring to deliver institutional-grade trading insights. Built specifically for **Barclays Credit Trading**, it addresses the daily needs of traders and risk managers.
+This platform combines quantitative finance, machine learning, and real-time monitoring to deliver institutional-grade trading insights. 
 
 ### What This Platform Does
 
